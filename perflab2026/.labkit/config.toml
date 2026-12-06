@@ -1,0 +1,29 @@
+server_url = "https://lab.ruc.rion.moe"
+lab = "perflab"
+
+[problems.w0]
+dir = "w0"
+
+[problems.w1]
+dir = "w1"
+
+[problems.w2]
+dir = "w2"
+
+[problems.w3]
+dir = "w3"
+
+[problems.w4]
+dir = "w4"
+
+[problems.w5]
+dir = "w5"
+
+[problems.p1]
+dir = "p1"
+
+[problems.p2]
+dir = "p2"
+
+[problems.p3]
+dir = "p3"
