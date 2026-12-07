@@ -5,7 +5,15 @@
 int64_t run_kernel(const int32_t *a, int n)
 {
     int64_t sum = 0;
-    for (int i = 0; i < n; i += 4)
-        sum += a[i] * a[i] + a[i + 1] * a[i + 1] + a[i + 2] * a[i + 2] + a[i + 3] * a[i + 3];
-    return sum;
+	int i = 0;
+    for (i = 0; i + 3 < n; i += 4) {
+		int64_t part_sum = 0;
+		for (int j = 0; j < 4; j++) {
+			int64_t temp = a[i + j];
+			part_sum += temp * temp;
+		}
+        sum += part_sum;
+	}
+    while (i < n) {sum += a[i] * a[i]; ++i;}
+	return sum;
 }
